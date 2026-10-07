@@ -1,0 +1,7 @@
+Molecule,N_basis,Functional,Time_s,Total_Energy_Ha
+Benzene (C6H6),114,pbe,3.81,-231.77280163163795
+Benzene (C6H6),114,skala-1.1,82.14,-231.97134527527865
+Benzene (C6H6),114,b3lyp,3.82,-232.08456999975238
+Naphthalene (C10H8),180,pbe,6.16,-385.11295180994057
+Naphthalene (C10H8),180,skala-1.1,283.46,-385.43698477814496
+Naphthalene (C10H8),180,b3lyp,6.13,-385.6141883968601

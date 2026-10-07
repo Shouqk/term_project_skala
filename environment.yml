@@ -1,0 +1,15 @@
+name: skala-benchmark
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - scipy
+  - matplotlib
+  - h5py
+  - pyscf=2.14
+  - pip:
+      - skala
